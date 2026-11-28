@@ -102,7 +102,6 @@ jobs:
           # Who does not sign, one to a line: the account number, then a note
           # on who it is. `gh api users/<username> --jq .id` prints a number.
           SKIPPED_ACCOUNTS: |
-            1028396    a maintainer
             29139614   Renovate, which sends the dependency updates
           # AI tools that may be named as a co-author, one to a line: the
           # account number, or the email address for a tool with no account,
